@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Ficha Médica</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <h1 class="Ficha">Ficha Médica</h1>
+    <p>Preencha seus dados</p>
+
+    <form action="/processar" method="POST">
+
+        <p>
+            <label for="conv">Você tem convênio?</label><br>
+        </p>
+        <p>
+            <input type="radio" id="sin" name="conv" value="sim">
+            <label for="sin">Sim</label>
+
+            <input type="radio" id="naoo" name="conv" value="naoo">
+            <label for="naoo">Não</label>
+        </p>
+
+        <p>
+            <label for="nome">Nome completo</label><br>
+            <input type="text" id="nome" name="nome" required>
+        </p>
+
+        <p>
+            <label for="data">Data de nascimento</label><br>
+            <input type="date" id="data" name="data" required>
+        </p>
+
+        <p>
+            <label for="tipos">Qual seu tipo sanguíneo</label><br>
+            <input type="text" id="tipos" name="tipos" required>
+        </p>
+
+        <p>Você é fumante?</p>
+
+        <p>
+            <input type="radio" id="sim" name="fumo" value="sim">
+            <label for="sim">Sim</label>
+
+            <input type="radio" id="nao" name="fumo" value="nao">
+            <label for="nao">Não</label>
+        </p>
+
+        <p>Você toma algum medicamento?</p>
+
+        <p>
+            <input type="radio" id="sim" name="med" value="sim">
+            <label for="sim">Sim</label>
+
+            <input type="radio" id="nao" name="med" value="nao">
+            <label for="sim">Não</label>
+        </p>
+
+        <p>
+            <label for="meds">Se sim, qual medicamento?</label><br>
+            <input type="text" id="meds" name="meds" required>
+        </p>
+
+        <p>Você consome bebida alcoolica?</p>
+
+        <p>
+            <input type="radio" id="positivo" name="alc" value="sim">
+            <label for="positivo">Sim</label>
+
+            <input type="radio" id="positivo" name="alc" value="nao">
+            <label for="positivo">Não</label>
+        </p>
+
+        <p>
+            <label for="contato">deixe seu contato aqui</label><br>
+            <input type="number" id="contato" name="contato" required>
+        </p>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+</body>
+</html>
